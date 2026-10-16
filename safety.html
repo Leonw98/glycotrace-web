@@ -76,17 +76,17 @@
 
         <section class="legal-section glass-card">
             <h2>1. Intended Use: Retrospective Analysis</h2>
-            <p>GlycoTrace is designed as a <strong>retrospective data integration and analysis platform</strong>. Its primary function is to consolidate historical data from FreeStyle Libre, Garmin, and MyFitnessPal to identify metabolic patterns and reduce the cognitive burden associated with Type 3c Diabetes and ADHD.</p>
+            <p>GlycoTrace is designed as a <strong>retrospective data integration and analysis platform</strong>. Its primary function is to bring your insulin, carbs, meals and the blood sugar readings you enter into one log, to identify metabolic patterns and reduce the cognitive burden associated with Type 3c Diabetes and ADHD.</p>
             
             <div class="warning-box">
                 <h3>⚠️ NOT A REAL-TIME MONITOR</h3>
-                <p>GlycoTrace is an analytical overlay. It is not a replacement for your FreeStyle Libre sensor, blood glucose meter, or manual tracking methods prescribed by your clinical team.</p>
+                <p>GlycoTrace is an analytical overlay. It is not a replacement for your CGM, blood glucose meter, or manual tracking methods prescribed by your clinical team.</p>
             </div>
         </section>
 
         <section class="legal-section glass-card">
             <h2>2. The "Primary Authority" Principle</h2>
-            <p>In any instance of data discrepancy, the <strong>Primary Medical Device</strong> (e.g., your Libre Reader or CGM) and your physical symptoms are the <strong>sole authorities</strong> for medical action.</p>
+            <p>In any instance of data discrepancy, the <strong>Primary Medical Device</strong> (e.g., your CGM app, reader or blood glucose meter) and your physical symptoms are the <strong>sole authorities</strong> for medical action.</p>
             <ul>
                 <li><strong>No Medical Advice:</strong> GlycoTrace does not calculate insulin doses or provide diagnostic conclusions.</li>
                 <li><strong>Validation:</strong> All retrospective insights provided by GlycoTrace must be reviewed with a qualified healthcare professional before making any changes to your treatment plan.</li>
@@ -97,16 +97,16 @@
             <h2>3. Notification Logic & Limitations</h2>
             <p>GlycoTrace utilizes time-based push notifications to assist with the executive function challenges of ADHD (e.g., dose reminders, enzyme timing).</p>
             <ul>
-                <li><strong>Data Latency:</strong> Notifications triggered via Libre LinkUp sync are subject to cloud-to-cloud latency and internet connectivity. There may be a delay between a glucose event and a GlycoTrace notification.</li>
+                <li><strong>No Live Glucose:</strong> GlycoTrace does not connect to your CGM or meter, so it cannot see a glucose event as it happens. Its reminders are time-based only.</li>
                 <li><strong>Never in Isolation:</strong> Notifications should serve as a "prompt for review" only. They must never be used in isolation to justify an insulin bolus or corrective action. Always verify the current "live" reading on your primary CGM app or reader.</li>
             </ul>
         </section>
 
         <section class="legal-section glass-card">
             <h2>4. Technical Resilience & Connectivity</h2>
-            <p>As a sovereign data tool, GlycoTrace relies on third-party API stability.</p>
+            <p>GlycoTrace only knows what you log in it.</p>
             <ul>
-                <li><strong>Sync Dependency:</strong> If Libre LinkUp, Garmin Connect, or MyFitnessPal servers are offline, GlycoTrace logic may be based on "stale" data.</li>
+                <li><strong>Manual Entry:</strong> Readings, doses and meals you have not logged yet are missing from its insights, so they may be based on incomplete data.</li>
                 <li><strong>User Responsibility:</strong> It is the user's responsibility to ensure their mobile device is not in "Low Power Mode" or "Do Not Disturb," which may suppress life-critical timing reminders.</li>
             </ul>
         </section>

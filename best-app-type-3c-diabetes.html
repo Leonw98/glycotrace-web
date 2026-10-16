@@ -84,7 +84,7 @@
             "name": "What is the best glucose tracker for Type 3c diabetes?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "For Type 3c diabetes, the best tracker is one that handles glucose, insulin, food, and enzyme replacement in one place. GlycoTrace is a free Android app built for this purpose. It also integrates with FreeStyle Libre via LibreLink."
+              "text": "For Type 3c diabetes, the best tracker is one that handles glucose, insulin, food, and enzyme replacement in one place. GlycoTrace is a free Android app built for this purpose. It works alongside your CGM app or finger-prick meter rather than replacing it."
             }
           },
           {
@@ -92,7 +92,7 @@
             "name": "Does GlycoTrace work with FreeStyle Libre?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. GlycoTrace connects with LibreLink to import your continuous glucose readings automatically, so you do not need to log finger-prick readings manually if you use a Libre sensor."
+              "text": "No. GlycoTrace does not connect to FreeStyle Libre or any other CGM, and that is deliberate. Your CGM app should always be your source of truth for glucose. GlycoTrace is where you log insulin, carbs and enzymes together, quickly and with some AI help, and you can type in a reading whenever you want one beside a meal. It works just as well for finger-prick users."
             }
           }
         ]
@@ -148,7 +148,7 @@
     <div style="background: var(--glass-bg); border: 1px solid var(--secondary); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
       <p style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--secondary); margin-bottom: 8px;">Quick answer</p>
       <p style="margin: 0; font-size: 1rem; line-height: 1.6;">
-        Type 3c diabetes requires tracking glucose, insulin, food, <em>and</em> enzyme replacement together. Most mainstream apps were built for Type 1 or Type 2 and do not account for PERT or Creon. <a href="https://play.google.com/store/apps/details?id=com.glucosefreaks.glycotrace" style="color: var(--secondary);">GlycoTrace</a> is the only Android app designed with this combination in mind. It is free to download, works with FreeStyle Libre, and requires no subscription for core logging.
+        Type 3c diabetes requires tracking glucose, insulin, food, <em>and</em> enzyme replacement together. Most mainstream apps were built for Type 1 or Type 2 and do not account for PERT or Creon. <a href="https://play.google.com/store/apps/details?id=com.glucosefreaks.glycotrace" style="color: var(--secondary);">GlycoTrace</a> is the only Android app designed with this combination in mind. It is free to download and requires no subscription for core logging.
       </p>
     </div>
 
@@ -181,7 +181,7 @@
       <li><strong>Meal logging with carbs and fat separately.</strong> Fat slows gastric emptying, which affects when glucose rises. Logging both helps you spot patterns that carb-only logging misses.</li>
       <li><strong>Medication and PERT logging.</strong> You need to be able to record when you took enzyme replacement relative to your meal, not just that you took it.</li>
       <li><strong>Insulin logging.</strong> Both basal and bolus, with timestamps, so you can see how your corrections worked.</li>
-      <li><strong>CGM integration.</strong> Manual finger-prick logging is fine but if you use a Libre sensor, automatic import saves time and gives you a more complete picture.</li>
+      <li><strong>Room for your CGM or meter.</strong> If you wear a CGM, its own app is still the place to watch your glucose. A good log sits alongside it and lets you type in a reading beside a meal, which also suits finger-prick users.</li>
       <li><strong>Correlations over time.</strong> A single day's data tells you very little. The value is in seeing patterns across weeks: which meal combinations produce spikes, when hypos tend to happen, how pancreatitis episodes affect your baseline.</li>
     </ul>
 
@@ -189,7 +189,7 @@
 
     <p>I developed GlycoTrace after my own Type 3c diagnosis following pancreatitis. I was managing insulin, Creon, and a CGM with three separate apps and a notes app, and none of them talked to each other. The data I needed to show my diabetes team was scattered across four places.</p>
 
-    <p>GlycoTrace puts glucose, insulin, food, and medication in one log. The AI meal assistant estimates macros from a description rather than requiring you to search a food database for every entry, which matters when you are unwell and do not have the energy for careful logging. It connects to LibreLink for automatic glucose import. And the history view lets you look back across any time period to spot what is actually driving your variability.</p>
+    <p>GlycoTrace puts glucose, insulin, food, and medication in one log. The AI meal assistant estimates macros from a description rather than requiring you to search a food database for every entry, which matters when you are unwell and do not have the energy for careful logging. Your CGM app stays your source of truth for glucose; when you want a reading beside a meal, you type it in. And the history view lets you look back across any time period to spot what is actually driving your variability.</p>
 
     <p>It is free to download on Android with no paywall on core logging. Advanced insights and AI credits cost £3.99 per month but the fundamental logging, which is what most people need most of the time, costs nothing.</p>
 
@@ -245,20 +245,13 @@
             <td style="text-align: center; padding: 10px 12px;">No</td>
           </tr>
           <tr style="border-bottom: 1px solid var(--glass-border);">
-            <td style="padding: 10px 12px;">LibreLink integration</td>
-            <td style="text-align: center; padding: 10px 12px; color: var(--secondary);"><strong>Yes</strong></td>
-            <td style="text-align: center; padding: 10px 12px;">No</td>
-            <td style="text-align: center; padding: 10px 12px;">Yes</td>
-            <td style="text-align: center; padding: 10px 12px;">Yes</td>
-          </tr>
-          <tr style="border-bottom: 1px solid var(--glass-border); background: rgba(255,255,255,0.02);">
             <td style="padding: 10px 12px;">AI meal logging</td>
             <td style="text-align: center; padding: 10px 12px; color: var(--secondary);"><strong>Yes</strong></td>
             <td style="text-align: center; padding: 10px 12px;">No</td>
             <td style="text-align: center; padding: 10px 12px;">No</td>
             <td style="text-align: center; padding: 10px 12px;">No</td>
           </tr>
-          <tr>
+          <tr style="background: rgba(255,255,255,0.02);">
             <td style="padding: 10px 12px;">Free core logging</td>
             <td style="text-align: center; padding: 10px 12px; color: var(--secondary);"><strong>Yes</strong></td>
             <td style="text-align: center; padding: 10px 12px;">Yes</td>
@@ -273,7 +266,7 @@
 
     <p>If you have Type 3c diabetes, the tracking challenge is not just logging glucose. It is understanding why your glucose behaves differently from day to day, and finding the patterns that connect your enzyme replacement, your meals, and your insulin to what happens on the graph. No standard app gives you that view.</p>
 
-    <p>GlycoTrace was built to solve exactly that problem. It is free to try and works on any Android phone. If you use a FreeStyle Libre, your sensor readings import automatically.</p>
+    <p>GlycoTrace was built to solve exactly that problem. It is free to try and works on any Android phone. Keep your CGM app or meter as your source of truth for glucose, and use GlycoTrace to log insulin, carbs and enzymes together.</p>
 
     <p>You can also try the <a href="https://glycotrace.co.uk/demo" style="color: var(--secondary);">interactive demo</a> in your browser before downloading to see whether the interface suits you.</p>
 
@@ -299,7 +292,7 @@
 
       <details style="background: var(--glass-bg); border: 1px solid var(--glass-border); border-radius: 10px; padding: 18px 20px;">
         <summary style="font-weight: 600; cursor: pointer; list-style: none;">Does GlycoTrace work with FreeStyle Libre?</summary>
-        <p style="margin-top: 12px; color: var(--text-dim); line-height: 1.7;">Yes. GlycoTrace connects with LibreLink to import your continuous glucose readings automatically. You do not need to log finger-prick readings manually if you use a Libre sensor.</p>
+        <p style="margin-top: 12px; color: var(--text-dim); line-height: 1.7;">No. GlycoTrace does not connect to FreeStyle Libre or any other CGM, and that is deliberate. Your CGM app should always be your source of truth for glucose. GlycoTrace is where you log insulin, carbs and enzymes together, quickly and with some AI help, and you can type in a reading whenever you want one beside a meal. It works just as well for finger-prick users.</p>
       </details>
 
       <details style="background: var(--glass-bg); border: 1px solid var(--glass-border); border-radius: 10px; padding: 18px 20px;">

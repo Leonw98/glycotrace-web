@@ -77,15 +77,15 @@
               "name": "What can I log in the browser?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Glucose readings, food with carbohydrates and macros, pancreatic enzyme (PERT) doses alongside meals, rapid and long-acting insulin, exercise, weight, medication and appointments. You can also import a CGM CSV export, review and edit your history, and set weekly goals."
+                "text": "Glucose readings, food with carbohydrates and macros, pancreatic enzyme (PERT) doses alongside meals, rapid and long-acting insulin, exercise, weight, medication and appointments. You can also import glucose readings from a CSV file, review and edit your history, and set weekly goals."
               }
             },
             {
               "@type": "Question",
-              "name": "Can I import my FreeStyle Libre data in the browser?",
+              "name": "Can I import glucose readings from a file in the browser?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. The web app accepts a glucose CSV export, for example from LibreView. It reads the glucose and timestamp columns and ignores the rest, and the imported readings sync to your phone as well."
+                "text": "Yes. The web app accepts a glucose CSV file, such as an export from your meter. It reads the glucose and timestamp columns and ignores the rest, and the imported readings appear on your phone as well. GlycoTrace does not connect to any CGM: your CGM app stays your source of truth for glucose."
               }
             },
             {
@@ -182,8 +182,8 @@
                     <p style="color: var(--text-dim); font-size: 0.95rem;">Keep doses and upcoming clinic dates in the same record as the data you will be discussing.</p>
                 </div>
                 <div class="glass-card">
-                    <h3 style="margin-top: 0;">CGM CSV import</h3>
-                    <p style="color: var(--text-dim); font-size: 0.95rem;">Upload a glucose export from LibreView or a similar service. The imported readings sync to your phone too.</p>
+                    <h3 style="margin-top: 0;">Glucose CSV import</h3>
+                    <p style="color: var(--text-dim); font-size: 0.95rem;">Upload a CSV file of glucose readings, such as an export from your meter. The imported readings appear on your phone too.</p>
                 </div>
                 <div class="glass-card">
                     <h3 style="margin-top: 0;">History and goals</h3>
@@ -204,7 +204,6 @@
             <ul style="color: var(--text-dim); padding-left: 20px;">
                 <li style="margin-bottom: 8px;"><strong>Barcode scanning</strong> for packaged food, which needs a camera</li>
                 <li style="margin-bottom: 8px;"><strong>AI food estimation and voice entry</strong> for logging a meal without typing it out</li>
-                <li style="margin-bottom: 8px;"><strong>Automatic LibreLink sync</strong>, rather than importing a CSV yourself</li>
                 <li style="margin-bottom: 8px;"><strong>Insights and pattern analysis</strong> across your logged history</li>
                 <li style="margin-bottom: 8px;"><strong>Clinical PDF reports</strong> to take to appointments</li>
                 <li style="margin-bottom: 0;"><strong>Reminders and a home-screen widget</strong></li>
@@ -231,8 +230,8 @@
             </div>
 
             <div class="glass-card legal-section" style="margin-bottom: 16px;">
-                <h3 style="margin-top: 0;">Can I import my FreeStyle Libre data?</h3>
-                <p style="color: var(--text-dim); margin-bottom: 0;">Yes. Upload a glucose CSV export, for example from LibreView. It reads the glucose and timestamp columns and ignores everything else.</p>
+                <h3 style="margin-top: 0;">Can I import glucose readings from a file?</h3>
+                <p style="color: var(--text-dim); margin-bottom: 0;">Yes. Upload a CSV file of glucose readings, such as an export from your meter. It reads the glucose and timestamp columns and ignores everything else. GlycoTrace does not connect to any CGM; your CGM app stays your source of truth for glucose.</p>
             </div>
 
             <div class="glass-card legal-section">

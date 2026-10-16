@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GlycoTrace | Diabetes, GLP-1 and Calorie Tracker - All Types + Non-Diabetic Mode</title>
     <link rel="icon" type="image/png" href="logo.png">
-    <meta name="description" content="Free blood sugar, GLP-1, calorie and exercise tracker. Built for Type 1, Type 2, Type 3c and gestational diabetes, ADHD-friendly design, FreeStyle Libre compatible. AI-powered insights and a dedicated Creon/PERT calculator companion app.">
-    <meta name="keywords" content="diabetes tracker, blood sugar app, glucose tracker app, Type 3c diabetes app, Type 1 diabetes app, Type 2 diabetes app, gestational diabetes app, ADHD diabetes app, GLP-1 tracker, Ozempic tracker, Mounjaro tracker, calorie tracker, exercise log, pancreatic diabetes, enzyme tracker, PERT tracker, Creon dose calculator, FreeStyle Libre companion app, LibreLink companion, CGM tracker, time in range, intermittent fasting tracker, AI food tracker">
+    <meta name="description" content="Free blood sugar, GLP-1, calorie and exercise tracker. Built for Type 1, Type 2, Type 3c and gestational diabetes, ADHD-friendly design. Log insulin and carbs together in seconds, with AI help. Works beside your CGM app or finger-prick meter, plus a dedicated Creon/PERT calculator companion app.">
+    <meta name="keywords" content="diabetes tracker, blood sugar app, glucose tracker app, Type 3c diabetes app, Type 1 diabetes app, Type 2 diabetes app, gestational diabetes app, ADHD diabetes app, GLP-1 tracker, Ozempic tracker, Mounjaro tracker, calorie tracker, exercise log, pancreatic diabetes, enzyme tracker, PERT tracker, Creon dose calculator, insulin and carb log, finger-prick log, CGM companion app, time in range, intermittent fasting tracker, AI food tracker">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://glycotrace.co.uk/">
     <meta property="og:title" content="GlycoTrace - Diabetes, GLP-1 and Calorie Tracker (All Types)">
@@ -59,7 +59,7 @@
             "Insulin logging (rapid and long-acting separated)",
             "Food and macro tracking with AI estimation",
             "Exercise logging with glucose impact analysis",
-            "LibreLink CGM data import",
+            "Blood sugar readings typed in by hand, with a prompt when a meal has no recent reading",
             "AI-powered metabolic insights (Glycoflow)",
             "Monthly PDF health reports",
             "Fasting timer with metabolic phase tracking",
@@ -122,7 +122,7 @@
             <div class="hero-content">
                 <span class="badge-premium">Diabetes · GLP-1 · Wellness · ADHD-Friendly</span>
                 <h1>One Tracker for <span class="gradient-text">Every Metabolism</span>.</h1>
-                <p>GlycoTrace is a free <strong>blood sugar, GLP-1, calorie and exercise tracker</strong>. Built for <strong>Type 1, Type 2, Type 3c and gestational diabetes</strong>, <strong>Ozempic / Mounjaro users</strong>, FreeStyle Libre users, and non-diabetics using it as a calorie and activity log. Designed to be <strong>ADHD-friendly</strong> from the ground up.</p>
+                <p>GlycoTrace is a free <strong>blood sugar, GLP-1, calorie and exercise tracker</strong>. Built for <strong>Type 1, Type 2, Type 3c and gestational diabetes</strong>, <strong>Ozempic / Mounjaro users</strong>, finger-prick and CGM users alike, and non-diabetics using it as a calorie and activity log. Designed to be <strong>ADHD-friendly</strong> from the ground up.</p>
                 <div class="hero-btns">
                     <a href="https://play.google.com/store/apps/details?id=com.glucosefreaks.glycotrace" target="_blank" rel="noopener" class="btn-primary-fancy">Download on Google Play</a>
                     <a href="/web-app" class="btn-nav" style="display:inline-flex;align-items:center;">On iPhone? Use the web app</a>
@@ -146,7 +146,7 @@
                     <div class="section-tag">The Backstory</div>
                     <h2>I built this because I was tired of jumping between apps to find the 'Why'.</h2>
                     <p>GlycoTrace started as a personal project. When I was diagnosed with <strong>Type 3c diabetes</strong>, I quickly realised how much of our care is a "missing puzzle." I discovered vital treatments like <strong>Enzyme Therapy</strong> through my own research: it was never mentioned by my clinicians, and I know others in the UK facing the same silence.</p>
-                    <p>I built GlycoTrace to move from reactive monitoring to <strong>Retrospective Auditing</strong>. By comparing live sensor data against backfilled CSV truth-data, we identify the patterns and "Near Misses" that standard alarms can often miss.</p>
+                    <p>Your CGM or meter is, and should always be, your source of truth for glucose. What I was missing was a quick way to log <strong>insulin and carbs together</strong>, with some AI help on the food, so I could see what actually moved my numbers.</p>
                     <p>Whether you're T1, T2, T3c, or simply looking for a <strong>clear way to track</strong> how your lifestyle impacts your metabolism, GlycoTrace is designed for you. I want to make metabolic health logical, accessible, and community-driven.</p>
                 </div>
             </div>
@@ -158,7 +158,7 @@
             <div class="momentum-grid-fancy">
                 <div class="momentum-text-premium">
                     <div class="section-tag">Metabolic Momentum</div>
-                    <h2>The Math of Flow: Identifying change before the sensor screams.</h2>
+                    <h2>The Math of Flow: Identifying change before the numbers spiral.</h2>
                     <p>A simple logbook can't handle metabolic momentum. We treat your biology like an enterprise data problem, tracking the <strong>Rate of Change</strong> to distinguish between a dietary spike and exercise-induced stress.</p>
                     <p>By analysing the velocity of your glucose trends, Glycoflow identifies the patterns that standard alarms often miss, giving you the clarity to act with precision.</p>
                 </div>
@@ -202,8 +202,8 @@
             <div class="feature-grid-fancy">
                 <div class="glass-card feature-item">
                     <div class="icon-glow">⚡</div>
-                    <h3>The Phantom Auditor</h3>
-                    <p>Identifying "Near Misses" by reconciling live LLU streams against backfilled CSV truth-data for absolute precision.</p>
+                    <h3>Insulin and Carbs, Together</h3>
+                    <p>Log a meal, its carbs and your insulin dose in one go. AI estimates the carbs from a photo, your voice or a few words, and you check the numbers.</p>
                 </div>
                 <div class="glass-card feature-item">
                     <div class="icon-glow">💊</div>
@@ -212,8 +212,8 @@
                 </div>
                 <div class="glass-card feature-item">
                     <div class="icon-glow">📸</div>
-                    <h3>Zero-Latency Garmin Import</h3>
-                    <p>I deliberately dropped the slow 6-hour Health Connect sync. Instead, import stats instantly via **on-device OCR** from your Garmin or fitness watch screen. No waiting, just precision.</p>
+                    <h3>Your CGM Stays in Charge</h3>
+                    <p>GlycoTrace does not try to replace your CGM app or meter. Keep using it for glucose; type readings in when you want them beside a meal. Finger-prick users get a prompt when a meal has no recent reading.</p>
                 </div>
                 <div class="glass-card feature-item">
                     <div class="icon-glow">🔥</div>
@@ -382,7 +382,7 @@
         <div class="container">
             <div class="cta-glass-card">
                 <h2>GlycoTrace is live.</h2>
-                <p>Free to download on Android. Track blood sugar, insulin, food and exercise across <strong>Type 3c, Type 1, Type 2, gestational and pre-diabetes</strong>, <strong>GLP-1 (Ozempic / Mounjaro) journeys</strong>, and FreeStyle Libre users.</p>
+                <p>Free to download on Android. Track blood sugar, insulin, food and exercise across <strong>Type 3c, Type 1, Type 2, gestational and pre-diabetes</strong>, <strong>GLP-1 (Ozempic / Mounjaro) journeys</strong>, whether you use a CGM or a finger-prick meter.</p>
 
                 <p style="margin-top: -20px; font-size: 1.1rem; opacity: 0.9;">Built by someone with ADHD, for people who forget. Fast logging, persistent reminders and bulk catch-up entry so missing a day does not mean losing your data story.</p>
 
