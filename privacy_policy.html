@@ -54,7 +54,7 @@
 
     <main class="container py-80">
         <h1>Privacy Policy</h1>
-        <p class="last-updated">Last Updated: 11 April 2026</p>
+        <p class="last-updated">Last Updated: 16 October 2026</p>
 
         <section class="legal-section glass-card">
             <p>GlycoTrace ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, store, and safeguard your health and personal data when you use the GlycoTrace mobile application ("the App").</p>
@@ -67,7 +67,7 @@
             <h3>1.1 Data You Provide</h3>
             <ul>
                 <li><strong>Account Information:</strong> Email address (collected via Supabase Auth at sign-up).</li>
-                <li><strong>Health Data (Special Category):</strong> Blood glucose readings (manual entry or imported via LibreLink), food intake (calories, carbohydrates, protein, fat), insulin dosages (rapid-acting and long-acting, recorded separately), body weight, and exercise activity (type, duration, intensity).</li>
+                <li><strong>Health Data (Special Category):</strong> Blood glucose readings (entered by you), food intake (calories, carbohydrates, protein, fat), insulin dosages (rapid-acting and long-acting, recorded separately), body weight, and exercise activity (type, duration, intensity).</li>
                 <li><strong>Health Goals:</strong> User-configured targets for time in range, post-meal glucose, CV%, and weight management.</li>
                 <li><strong>Preferences:</strong> Notification settings, fasting style, display preferences.</li>
             </ul>
@@ -95,7 +95,6 @@
                 <tr><th>Processing Activity</th><th>Legal Basis (UK GDPR)</th></tr>
                 <tr><td>Core app functionality (storing and analysing your health data)</td><td><strong>Explicit consent</strong> (Article 9(2)(a)): provided when you create an account and begin logging health data</td></tr>
                 <tr><td>AI-powered insights (Glycoflow AI chat)</td><td><strong>Explicit consent</strong>: you choose to use the AI feature; anonymised data only</td></tr>
-                <tr><td>LibreLink glucose import</td><td><strong>Explicit consent</strong>: you initiate the connection in Settings</td></tr>
                 <tr><td>Advertising (AdMob)</td><td><strong>Legitimate interest</strong> (free tier) / consent for personalised ads</td></tr>
                 <tr><td>Subscription management (RevenueCat)</td><td><strong>Contract performance</strong> (Article 6(1)(b))</td></tr>
                 <tr><td>Anonymised research data (see Section 7)</td><td><strong>Explicit opt-in consent</strong> (Article 9(2)(a))</td></tr>
@@ -130,7 +129,6 @@
                 <li><strong>Row Level Security (RLS):</strong> Database policies enforce that each user can only read/write their own data.</li>
                 <li><strong>No secrets in the app:</strong> API keys for AI and external services are stored as server-side secrets, never bundled in the app binary.</li>
                 <li><strong>Biometric authentication:</strong> Optional fingerprint/face unlock protects app access on-device.</li>
-                <li><strong>LibreLink credentials:</strong> Your LibreLink bearer token is stored server-side only and never sent to the client device.</li>
             </ul>
 
             <h3>4.3 Data Retention</h3>
@@ -171,12 +169,6 @@
                     <td><a href="https://www.revenuecat.com/privacy">Link</a></td>
                 </tr>
                 <tr>
-                    <td><strong>LibreLink Up</strong></td>
-                    <td>CGM glucose import (user-initiated)</td>
-                    <td>Credentials sent to Abbott API via server-side Edge Function</td>
-                    <td><a href="https://www.librelinkup.com/privacy-policy">Link</a></td>
-                </tr>
-                <tr>
                     <td><strong>Google ML Kit</strong></td>
                     <td>On-device text recognition</td>
                     <td><strong>None</strong> : all processing runs locally</td>
@@ -200,7 +192,7 @@
                 <li><strong>Portability (Article 20):</strong> You can export your data as a PDF health report from within the App.</li>
                 <li><strong>Rectification (Article 16):</strong> You can edit or correct any health entry directly in the App.</li>
                 <li><strong>Erasure (Article 17):</strong> You can permanently delete all your data using the "Delete My Account &amp; Data" button in Settings. This is instant and irreversible.</li>
-                <li><strong>Restrict Processing (Article 18):</strong> You can stop using specific features (e.g., AI chat, LibreLink sync) without deleting your account.</li>
+                <li><strong>Restrict Processing (Article 18):</strong> You can stop using specific features (e.g., AI chat) without deleting your account.</li>
                 <li><strong>Withdraw Consent (Article 7(3)):</strong> You may withdraw consent at any time by deleting your account. Withdrawal does not affect the lawfulness of processing before withdrawal.</li>
                 <li><strong>Object (Article 21):</strong> You may object to processing based on legitimate interest (e.g., advertising) by contacting us.</li>
                 <li><strong>Complaint:</strong> You have the right to lodge a complaint with the <strong>Information Commissioner's Office (ICO)</strong> at <a href="https://ico.org.uk" style="color: var(--accent);">ico.org.uk</a>.</li>
