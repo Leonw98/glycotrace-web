@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GlycoTrace Web App | Log Diabetes Data in Your Browser</title>
-    <meta name="description" content="Use GlycoTrace in any browser, on iPhone, iPad, Mac or Windows. Log glucose, food, enzymes, insulin, exercise and medication with no app to install. Same account and same data as the Android app.">
+    <meta name="description" content="Use GlycoTrace in any browser, on iPhone, iPad, Mac or Windows. Log blood sugar, food, enzymes, insulin and exercise with no app to install. Same account and same data as the Android app.">
     <meta name="keywords" content="diabetes app for iphone, diabetes tracker browser, web based diabetes log, glucose tracker online, type 3c diabetes app iphone, diabetes app no download, log glucose in browser, PERT tracker web">
     <link rel="icon" type="image/png" href="logo.png">
     <link rel="canonical" href="https://glycotrace.co.uk/web-app">
@@ -24,7 +24,7 @@
           "@id": "https://glycotrace.co.uk/web-app",
           "url": "https://glycotrace.co.uk/web-app",
           "name": "GlycoTrace Web App: Log Your Diabetes Data in Any Browser",
-          "description": "Use GlycoTrace in any browser, on iPhone, iPad, Mac or Windows. Log glucose, food, enzymes, insulin, exercise and medication with no app to install.",
+          "description": "Use GlycoTrace in any browser, on iPhone, iPad, Mac or Windows. Log blood sugar, food, enzymes, insulin and exercise with no app to install.",
           "isPartOf": { "@id": "https://glycotrace.co.uk/#organisation" },
           "publisher": {
             "@type": "Organization",
@@ -77,7 +77,7 @@
               "name": "What can I log in the browser?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Glucose readings, food with carbohydrates and macros, pancreatic enzyme (PERT) doses alongside meals, rapid and long-acting insulin, exercise, weight, medication and appointments. You can also import glucose readings from a CSV file, review and edit your history, and set weekly goals."
+                "text": "Blood sugar readings, food with carbohydrates and macros, pancreatic enzyme (PERT) doses alongside meals, rapid-acting, long-acting and correction insulin, and exercise. You can also import glucose readings from a CSV file, review, edit and copy your history, and track today against your daily nutrition goals."
               }
             },
             {
@@ -85,7 +85,7 @@
               "name": "Can I import glucose readings from a file in the browser?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. The web app accepts a glucose CSV file, such as an export from your meter. It reads the glucose and timestamp columns and ignores the rest, and the imported readings appear on your phone as well. GlycoTrace does not connect to any CGM: your CGM app stays your source of truth for glucose."
+                "text": "Yes. The web app accepts a glucose CSV file, such as an export from your meter, in mmol/L or mg/dL. It finds the time and glucose columns, or lets you choose them if the headings are unusual, shows a preview before anything is saved, and the imported readings appear on your phone as well. GlycoTrace does not connect to any CGM: your CGM app stays your source of truth for glucose."
               }
             },
             {
@@ -156,8 +156,8 @@
             <p class="text-centre" style="color: var(--text-dim); max-width: 640px; margin: 0 auto 32px;">Everything the daily log needs, not a read-only summary.</p>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 24px;">
                 <div class="glass-card">
-                    <h3 style="margin-top: 0;">Glucose</h3>
-                    <p style="color: var(--text-dim); font-size: 0.95rem;">Readings in mmol/L, plotted across 7, 14, 30 or 90 days with time in range and your average.</p>
+                    <h3 style="margin-top: 0;">Blood sugar</h3>
+                    <p style="color: var(--text-dim); font-size: 0.95rem;">Finger-prick or meter readings in mmol/L, with the time you took them.</p>
                 </div>
                 <div class="glass-card">
                     <h3 style="margin-top: 0;">Food and carbs</h3>
@@ -165,27 +165,27 @@
                 </div>
                 <div class="glass-card">
                     <h3 style="margin-top: 0;">PERT enzymes</h3>
-                    <p style="color: var(--text-dim); font-size: 0.95rem;">Record Creon and other enzyme doses against the meal they belong to, so the two are never separated.</p>
+                    <p style="color: var(--text-dim); font-size: 0.95rem;">Record Creon and other enzyme doses against the meal they belong to, with a guideline dose to start from that you can change.</p>
                 </div>
                 <div class="glass-card">
                     <h3 style="margin-top: 0;">Insulin</h3>
-                    <p style="color: var(--text-dim); font-size: 0.95rem;">Rapid-acting and long-acting logged separately, with the time you actually took the dose.</p>
+                    <p style="color: var(--text-dim); font-size: 0.95rem;">Rapid-acting, long-acting and correction doses logged separately, with the time you actually took the dose.</p>
                 </div>
                 <div class="glass-card">
-                    <h3 style="margin-top: 0;">Exercise and weight</h3>
-                    <p style="color: var(--text-dim); font-size: 0.95rem;">Activity type and duration, plus weight over time, both sitting alongside your glucose rather than in another app.</p>
+                    <h3 style="margin-top: 0;">Exercise</h3>
+                    <p style="color: var(--text-dim); font-size: 0.95rem;">Activity type and duration, sitting alongside your blood sugar rather than in another app. Log a regular session again in one tap.</p>
                 </div>
                 <div class="glass-card">
-                    <h3 style="margin-top: 0;">Medication and appointments</h3>
-                    <p style="color: var(--text-dim); font-size: 0.95rem;">Keep doses and upcoming clinic dates in the same record as the data you will be discussing.</p>
+                    <h3 style="margin-top: 0;">Today and averages</h3>
+                    <p style="color: var(--text-dim); font-size: 0.95rem;">Today's calories, carbs, protein and fat against your daily goals, and nutrition averages over 7, 14, 30 or 90 days.</p>
                 </div>
                 <div class="glass-card">
                     <h3 style="margin-top: 0;">Glucose CSV import</h3>
-                    <p style="color: var(--text-dim); font-size: 0.95rem;">Upload a CSV file of glucose readings, such as an export from your meter. The imported readings appear on your phone too.</p>
+                    <p style="color: var(--text-dim); font-size: 0.95rem;">Upload a CSV file of glucose readings, such as an export from your meter. If the headings are unusual, you choose the columns, and you see a preview before anything is saved. The readings appear on your phone too.</p>
                 </div>
                 <div class="glass-card">
-                    <h3 style="margin-top: 0;">History and goals</h3>
-                    <p style="color: var(--text-dim); font-size: 0.95rem;">Review past entries, correct anything you got wrong, and set weekly targets for calories, carbs, protein and fat.</p>
+                    <h3 style="margin-top: 0;">History</h3>
+                    <p style="color: var(--text-dim); font-size: 0.95rem;">Review past entries, correct or delete anything you got wrong, and copy a day as text to paste into your own AI.</p>
                 </div>
             </div>
         </section>
@@ -203,7 +203,6 @@
                 <li style="margin-bottom: 8px;"><strong>Barcode scanning</strong> for packaged food, which needs a camera</li>
                 <li style="margin-bottom: 8px;"><strong>AI food estimation and voice entry</strong> for logging a meal without typing it out</li>
                 <li style="margin-bottom: 8px;"><strong>Photo logging</strong> of a plate or a nutrition label</li>
-                <li style="margin-bottom: 8px;"><strong>Copy a day as text</strong> to paste into your own AI</li>
                 <li style="margin-bottom: 0;"><strong>Reminders and a home-screen widget</strong></li>
             </ul>
             <p style="margin-top: 16px;">If you have an Android phone, use that as your main log and treat the browser as the comfortable place to review. If you are on iPhone, the web app is the whole product.</p>
@@ -229,7 +228,7 @@
 
             <div class="glass-card legal-section" style="margin-bottom: 16px;">
                 <h3 style="margin-top: 0;">Can I import glucose readings from a file?</h3>
-                <p style="color: var(--text-dim); margin-bottom: 0;">Yes. Upload a CSV file of glucose readings, such as an export from your meter. It reads the glucose and timestamp columns and ignores everything else. GlycoTrace does not connect to any CGM; your CGM app stays your source of truth for glucose.</p>
+                <p style="color: var(--text-dim); margin-bottom: 0;">Yes. Upload a CSV file of glucose readings, such as an export from your meter, in mmol/L or mg/dL. It finds the time and glucose columns, or lets you choose them, and shows a preview before anything is saved. GlycoTrace does not connect to any CGM; your CGM app stays your source of truth for glucose.</p>
             </div>
 
             <div class="glass-card legal-section">
