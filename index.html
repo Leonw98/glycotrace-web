@@ -6,11 +6,11 @@
     <title>GlycoTrace | Diabetes, GLP-1 and Calorie Tracker - All Types + Non-Diabetic Mode</title>
     <link rel="icon" type="image/png" href="logo.png">
     <meta name="description" content="Free blood sugar, GLP-1, calorie and exercise tracker. Built for Type 1, Type 2, Type 3c and gestational diabetes, ADHD-friendly design. Log insulin and carbs together in seconds, with AI help. Works beside your CGM app or finger-prick meter, plus a dedicated Creon/PERT calculator companion app.">
-    <meta name="keywords" content="diabetes tracker, blood sugar app, glucose tracker app, Type 3c diabetes app, Type 1 diabetes app, Type 2 diabetes app, gestational diabetes app, ADHD diabetes app, GLP-1 tracker, Ozempic tracker, Mounjaro tracker, calorie tracker, exercise log, pancreatic diabetes, enzyme tracker, PERT tracker, Creon dose calculator, insulin and carb log, finger-prick log, CGM companion app, time in range, intermittent fasting tracker, AI food tracker">
+    <meta name="keywords" content="diabetes tracker, blood sugar app, glucose tracker app, Type 3c diabetes app, Type 1 diabetes app, Type 2 diabetes app, gestational diabetes app, ADHD diabetes app, GLP-1 tracker, Ozempic tracker, Mounjaro tracker, calorie tracker, exercise log, pancreatic diabetes, enzyme tracker, PERT tracker, Creon dose calculator, insulin and carb log, finger-prick log, CGM companion app, intermittent fasting tracker, AI food tracker">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://glycotrace.co.uk/">
     <meta property="og:title" content="GlycoTrace - Diabetes, GLP-1 and Calorie Tracker (All Types)">
-    <meta property="og:description" content="Free tracker for Type 1, Type 2, Type 3c diabetes, GLP-1 users (Ozempic/Mounjaro), and non-diabetic wellness. AI insights + a dedicated Creon/PERT calculator companion.">
+    <meta property="og:description" content="Free insulin and carb log for Type 1, Type 2 and Type 3c diabetes, GLP-1 users (Ozempic/Mounjaro) and finger-prick users. AI food logging, enzyme doses with meals, plus a dedicated Creon/PERT calculator companion.">
     <meta property="og:image" content="https://glycotrace.co.uk/Assets/app/og-dashboard.png">
     <link rel="canonical" href="https://glycotrace.co.uk/">
     <link rel="stylesheet" href="style.css?v=1.7">
@@ -40,7 +40,7 @@
           "operatingSystem": "Android",
           "applicationCategory": "HealthApplication",
           "applicationSubCategory": "Diabetes Management",
-          "description": "Free glucose tracker for Type 1, Type 2, and Type 3c diabetes. AI-powered insights, time in range analysis, insulin tracking, food logging, exercise impact, and monthly PDF health reports.",
+          "description": "Free insulin and carb log for Type 1, Type 2 and Type 3c diabetes. Log insulin, food, carbs, enzyme doses, exercise and blood sugar readings in one place, with AI help on the food. Your CGM or meter stays your source of truth for glucose.",
           "softwareVersion": "1.2.5",
           "downloadUrl": "https://play.google.com/store/apps/details?id=com.glucosefreaks.glycotrace",
           "installUrl": "https://play.google.com/store/apps/details?id=com.glucosefreaks.glycotrace",
@@ -55,15 +55,15 @@
             "jobTitle": "Lead Developer"
           },
           "featureList": [
-            "Blood glucose tracking and Time in Range analysis",
             "Insulin logging (rapid and long-acting separated)",
-            "Food and macro tracking with AI estimation",
-            "Exercise logging with glucose impact analysis",
+            "Food, carb and macro logging with AI estimates from text, voice or a photo",
+            "Barcode and nutrition label scanning",
+            "PERT enzyme doses logged with the meal they were taken with",
             "Blood sugar readings typed in by hand, with a prompt when a meal has no recent reading",
-            "AI-powered metabolic insights (Glycoflow)",
-            "Monthly PDF health reports",
-            "Fasting timer with metabolic phase tracking",
-            "Glycaemic variability (CV%) and estimated HbA1c (GMI)"
+            "Exercise logging with an optional AI calorie estimate",
+            "History timeline with Log Again and copy a day as text",
+            "Home screen widget for quick capture",
+            "Optional fasting timer with reminders"
           ]
         },
         {
@@ -89,7 +89,7 @@
           "name": "GlycoTrace | Glucose Tracker & Diabetes Management App",
           "isPartOf": { "@id": "https://glycotrace.co.uk/#organisation" },
           "about": { "@id": "https://glycotrace.co.uk/#app" },
-          "description": "Free glucose tracker for Type 1, Type 2, and Type 3c diabetes. Track blood sugar, insulin, food, and exercise. AI-powered insights and monthly health reports."
+          "description": "Free insulin and carb log for Type 1, Type 2 and Type 3c diabetes. Log blood sugar, insulin, food, enzymes and exercise, with AI help on the food."
         }
       ]
     }
@@ -122,7 +122,7 @@
             <div class="hero-content">
                 <span class="badge-premium">Diabetes · GLP-1 · Wellness · ADHD-Friendly</span>
                 <h1>One Tracker for <span class="gradient-text">Every Metabolism</span>.</h1>
-                <p>GlycoTrace is a free <strong>blood sugar, GLP-1, calorie and exercise tracker</strong>. Built for <strong>Type 1, Type 2, Type 3c and gestational diabetes</strong>, <strong>Ozempic / Mounjaro users</strong>, finger-prick and CGM users alike, and non-diabetics using it as a calorie and activity log. Designed to be <strong>ADHD-friendly</strong> from the ground up.</p>
+                <p>GlycoTrace is a free <strong>insulin, carb, blood sugar, calorie and exercise log</strong>. Built for <strong>Type 1, Type 2, Type 3c and gestational diabetes</strong>, <strong>Ozempic / Mounjaro users</strong>, finger-prick and CGM users alike, and non-diabetics using it as a calorie and activity log. Designed to be <strong>ADHD-friendly</strong> from the ground up.</p>
                 <div class="hero-btns">
                     <a href="https://play.google.com/store/apps/details?id=com.glucosefreaks.glycotrace" target="_blank" rel="noopener" class="btn-primary-fancy">Download on Google Play</a>
                     <a href="/web-app" class="btn-nav" style="display:inline-flex;align-items:center;">On iPhone? Use the web app</a>
@@ -208,7 +208,7 @@
                 <div class="glass-card feature-item">
                     <div class="icon-glow">💊</div>
                     <h3>Enzyme Tracker</h3>
-                    <p>Unique support for Type 3c and pancreatic insufficiency. Track your enzyme doses alongside your meals for better absorption mapping.</p>
+                    <p>Built for Type 3c and pancreatic insufficiency. Log your PERT dose with the meal it was taken with, and get a guideline dose suggestion based on the meal.</p>
                 </div>
                 <div class="glass-card feature-item">
                     <div class="icon-glow">📸</div>
@@ -217,55 +217,13 @@
                 </div>
                 <div class="glass-card feature-item">
                     <div class="icon-glow">🔥</div>
-                    <h3>Fasting Intelligence</h3>
-                    <p>Safety-Aware timers with an automatic "Safety Pivot" that prioritises metabolic stability if glucose drops below 4.0 mmol/L.</p>
+                    <h3>Fasting Timer</h3>
+                    <p>An optional fasting card on the dashboard that tracks your fast from your last meal, with milestone reminders. If your readings are falling fast during a fast, it warns you.</p>
                 </div>
                 <div class="glass-card feature-item">
                     <div class="icon-glow">🧠</div>
                     <h3>ADHD-Optimised Logging</h3>
-                    <p>Built by someone with ADHD, for people who forget. Persistent insulin reminders, one-tap quick logging, bulk catch-up entry, and streaks that make staying consistent feel achievable rather than overwhelming.</p>
-                </div>
-                <div class="glass-card feature-item">
-                    <div class="icon-glow">🧠</div>
-                    <h3>Glycoflow AI 2.0</h3>
-                    <p>Incorporating Momentum Analysis to distinguish between dietary spikes and exercise stress. High-fidelity auditing with separate Basal/Bolus averages for clear sensitivity insights.</p>
-                </div>
-                <div class="glass-card feature-item">
-                    <div class="icon-glow">🩺</div>
-                    <h3>Hypo Analysis</h3>
-                    <p>When your glucose goes low, the Insights screen breaks down what led up to it — preceding exercise, missed meals, rapid insulin — and shows your hypo pattern over time. Simple summary view, or full episode breakdown one tap away.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-        <section id="roadmap" class="features-premium" style="background: rgba(15, 12, 29, 0.4); border-top: 1px solid var(--glass-border);">
-        <div class="container">
-            <div class="section-header">
-                <div class="section-tag">The Future</div>
-                <h2 class="title-fancy">The Roadmap.</h2>
-                <p style="color: var(--text-dim); margin-top: 10px;">High-impact features currently in development.</p>
-            </div>
-            <div class="feature-grid-fancy">
-                <div class="glass-card feature-item">
-                    <div class="icon-glow" style="filter: grayscale(1) opacity(0.7);">🛡️</div>
-                    <h3>Stacked Dose Auditor</h3>
-                    <p>Smart safety alerts that track your active insulin peaks to prevent "insulin stacking" and severe hypos during correction doses.</p>
-                </div>
-                <div class="glass-card feature-item">
-                    <div class="icon-glow" style="filter: grayscale(1) opacity(0.7);">⚡</div>
-                    <h3>ADHD Interim Logging</h3>
-                    <p>A zero-friction placeholder engine. Type "Pizza" in a meeting, and GlycoTrace will nudge you to flesh out the details later when life slows down.</p>
-                </div>
-                <div class="glass-card feature-item">
-                    <div class="icon-glow" style="filter: grayscale(1) opacity(0.7);">📊</div>
-                    <h3>Logging Confidence Scores</h3>
-                    <p>Tell the AI how precise your log was. Did you weigh the carbs, or was it a "best guess"? Glycoflow adjusts its clinical weights based on your confidence.</p>
-                </div>
-                <div class="glass-card feature-item">
-                    <div class="icon-glow" style="filter: grayscale(1) opacity(0.7);">🤖</div>
-                    <h3>GlycoAgent Proactive AI</h3>
-                    <p>Moving from retrospective analysis to proactive guidance. An AI partner that identifies successful patterns and suggests lunch based on your best 16:8 fasts.</p>
+                    <p>Built by someone with ADHD, for people who forget. Insulin reminders, favourites and Log Again for the meals you repeat, a home screen widget for quick capture, and a missing-day entry so a forgotten day does not leave a hole in your log.</p>
                 </div>
             </div>
         </div>
@@ -339,7 +297,7 @@
                 <div class="glass-card feature-item">
                     <div class="icon-glow">🧩</div>
                     <h3>Pairs with GlycoTrace</h3>
-                    <p>Use GlucoEnzyme for quick dose decisions, then log the full picture in GlycoTrace for retrospective auditing.</p>
+                    <p>Use GlucoEnzyme for quick dose decisions, then log the full picture in GlycoTrace beside your meals and insulin.</p>
                 </div>
             </div>
 
@@ -363,7 +321,7 @@
                 <h2>GlycoTrace is live.</h2>
                 <p>Free to download on Android. Track blood sugar, insulin, food and exercise across <strong>Type 3c, Type 1, Type 2, gestational and pre-diabetes</strong>, <strong>GLP-1 (Ozempic / Mounjaro) journeys</strong>, whether you use a CGM or a finger-prick meter.</p>
 
-                <p style="margin-top: -20px; font-size: 1.1rem; opacity: 0.9;">Built by someone with ADHD, for people who forget. Fast logging, persistent reminders and bulk catch-up entry so missing a day does not mean losing your data story.</p>
+                <p style="margin-top: -20px; font-size: 1.1rem; opacity: 0.9;">Built by someone with ADHD, for people who forget. Fast logging, reminders and a missing-day entry, so a forgotten day does not mean losing your log.</p>
 
                 <div class="pilot-constraints" style="margin: 20px 0; padding: 15px; background: rgba(34, 211, 238, 0.05); border-radius: 12px; border: 1px solid var(--secondary);">
                     <p style="margin: 0; font-size: 0.9rem;"><strong>Platform status:</strong> <strong>Android live now</strong>. iOS version is in development. Leave your email on the <a href="/apply" style="color: var(--secondary);">download page</a> to be notified when the App Store version launches.</p>
@@ -383,7 +341,7 @@
                 </div>
                 
                 <p class="disclaimer" style="margin-top: 32px; max-width: 100%; font-size: 0.75rem; opacity: 0.7;">
-                    <strong>Community Disclaimer:</strong> GlycoTrace is a retrospective analysis tool, not a medical device. Peer insights are for informational purposes only. Consult your doctor before changing dosages or exercise.
+                    <strong>Disclaimer:</strong> GlycoTrace is a logging tool, not a medical device. AI estimates are for information only. Consult your doctor before changing dosages or exercise.
                 </p>
             </div>
         </div>
@@ -427,7 +385,6 @@
                     <a href="https://www.upwork.com/freelancers/~014bccaa700b2c5759" target="_blank">Upwork Profile</a>
                     <a href="mailto:team@glycotrace.co.uk">team@glycotrace.co.uk</a>
                     <a href="/web-app">Web App</a>
-                    <a href="/community_guidelines">Community Guidelines</a>
                     <a href="/privacy_policy">Privacy Policy</a>
                     <a href="/safety">User Safety</a>
                     <a href="/delete_account">Delete Account</a>
@@ -436,10 +393,10 @@
                     <p>&copy; 2026 LW Data Labs Ltd.</p>
                     <p class="legal">England & Wales Co. No. 17048417</p>
                     <div class="privacy-notice" style="margin-top: 15px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 15px;">
-                        <p style="font-size: 0.8rem; opacity: 0.8;"><strong>Privacy & Cookies:</strong> Glycoflow is built to be privacy-first. Your health data is stored securely in our encrypted PostgreSQL database and is never shared with third parties or used for advertising.</p>
+                        <p style="font-size: 0.8rem; opacity: 0.8;"><strong>Privacy & Cookies:</strong> GlycoTrace is built to be privacy-first. Your health data is stored securely in an encrypted database and is never sold or used for advertising.</p>
                     </div>
                     <div style="margin-top: 15px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 15px;">
-                        <p style="font-size: 0.75rem; opacity: 0.65; line-height: 1.5;"><strong>Medical Disclaimer:</strong> GlycoTrace is a personal data logging tool, not a medical device. It does not provide medical advice, diagnosis, or treatment. Always consult your diabetes healthcare team — including your doctor, diabetes nurse specialist, or dietitian — before changing your insulin, medication, or treatment plan.</p>
+                        <p style="font-size: 0.75rem; opacity: 0.65; line-height: 1.5;"><strong>Medical Disclaimer:</strong> GlycoTrace is a personal data logging tool, not a medical device. It does not provide medical advice, diagnosis, or treatment. Always consult your diabetes healthcare team, including your doctor, diabetes nurse specialist or dietitian, before changing your insulin, medication, or treatment plan.</p>
                     </div>
                 </div>
             </div>

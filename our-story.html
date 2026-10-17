@@ -45,21 +45,9 @@
             margin: 0 auto;
             line-height: 1.7;
         }
-        .video-wrap {
-            max-width: 760px;
-            margin: 60px auto;
-            border-radius: 16px;
-            overflow: hidden;
-            border: 1px solid var(--glass-border);
-            background: rgba(255,255,255,0.03);
-        }
-        .video-wrap video {
-            width: 100%;
-            display: block;
-        }
         .transcript-section {
             max-width: 680px;
-            margin: 0 auto 80px;
+            margin: 20px auto 80px;
         }
         .transcript-section h2 {
             font-size: 1rem;
@@ -91,7 +79,6 @@
             font-size: 1rem;
         }
         @media (max-width: 600px) {
-            .video-wrap { margin: 40px 16px; }
             .transcript-section { margin: 0 16px 60px; }
         }
     </style>
@@ -121,16 +108,9 @@
         </section>
 
         <div class="container">
-            <div class="video-wrap">
-                <video controls preload="metadata" poster="Assets/app/og-dashboard.png">
-                    <source src="Assets/founder-story.mp4" type="video/mp4">
-                    Your browser does not support the video element.
-                </video>
-            </div>
-
             <div class="transcript-section">
-                <h2>Transcript</h2>
-                <p>Hi, I'm Leon. I have Type 3c diabetes — had it for about three years after pancreatitis. I never wanted to make an app; I just wanted to make sense of my numbers. I had spreadsheets and was logging stuff in my Libre app and the Garmin app, trying to get the information to make sense of when my ratio changes, which happens quite a lot. I didn't really get there, so I thought there must be a better way of collecting all this information.</p>
+                <h2>In my words</h2>
+                <p>Hi, I'm Leon. I have Type 3c diabetes; I've had it for about three years, after pancreatitis. I never wanted to make an app; I just wanted to make sense of my numbers. I had spreadsheets and was logging stuff in my Libre app and the Garmin app, trying to get the information to make sense of when my ratio changes, which happens quite a lot. I didn't really get there, so I thought there must be a better way of collecting all this information.</p>
                 <p>I did look. There are a few apps, but not one that did everything I wanted. So, to cut a long story short, I made it.</p>
                 <p>The app logs insulin and carbs together, with some AI help on the food, and you can type in your blood sugar readings. Your CGM or meter stays your source of truth for glucose. It also tracks calories, carbs, protein, exercise, and insulin. I'm really interested in the patterns before and after exercise, that's where I was having most of my trouble. I got to a place which is a really good app for me, but I don't know if it would work for everyone. Let me know what you like, what you don't, and I can look to build that in.</p>
             </div>
@@ -168,7 +148,6 @@
                     <a href="https://www.upwork.com/freelancers/~014bccaa700b2c5759" target="_blank">Upwork Profile</a>
                     <a href="mailto:team@glycotrace.co.uk">team@glycotrace.co.uk</a>
                     <a href="/web-app">Web App</a>
-                    <a href="/community_guidelines">Community Guidelines</a>
                     <a href="/privacy_policy">Privacy Policy</a>
                     <a href="/safety">User Safety</a>
                     <a href="/delete_account">Delete Account</a>

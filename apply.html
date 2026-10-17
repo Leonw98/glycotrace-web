@@ -77,13 +77,13 @@
                 <div class="glass-card" style="padding: 32px 28px; border-color: var(--secondary);">
                     <div class="section-tag" style="background: var(--primary); color: #fff; margin-bottom: 16px;">Free · Android · Available Now</div>
                     <h2 style="margin: 0 0 8px; font-size: 1.5rem;">GlycoTrace</h2>
-                    <p style="color: var(--text-dim); font-size: 0.95rem; margin-bottom: 16px;">Insulin, carbs, blood sugar, GLP-1, food and exercise in one place, with AI help on the food. Insights and monthly PDF reports.</p>
+                    <p style="color: var(--text-dim); font-size: 0.95rem; margin-bottom: 16px;">Insulin, carbs, blood sugar, GLP-1, food and exercise in one place, with AI help on the food, and your enzyme doses beside your meals.</p>
                     <ul style="color: var(--text-dim); font-size: 0.9rem; padding-left: 20px; margin: 0 0 24px;">
                         <li style="margin-bottom: 6px;">Type 1 · Type 2 · Type 3c · Pre-diabetes</li>
-                        <li style="margin-bottom: 6px;">GLP-1 (Ozempic / Mounjaro) tracking</li>
+                        <li style="margin-bottom: 6px;">Food and carb logging for GLP-1 (Ozempic / Mounjaro) users</li>
                         <li style="margin-bottom: 6px;">Works beside your CGM app or finger-prick meter</li>
                         <li style="margin-bottom: 6px;">Hypo-aware logging + check-in reminders</li>
-                        <li style="margin-bottom: 0;">Cause &amp; Effect chart with carb &amp; mood overlays</li>
+                        <li style="margin-bottom: 0;">History timeline you can copy as text for your own AI</li>
                     </ul>
                     <a href="https://play.google.com/store/apps/details?id=com.glucosefreaks.glycotrace" target="_blank" rel="noopener" class="btn-primary-fancy" style="display: inline-block;">Download on Google Play</a>
                 </div>
@@ -96,7 +96,7 @@
                         <li style="margin-bottom: 6px;">For Creon, Nutrizym, Pancrex users</li>
                         <li style="margin-bottom: 6px;">Personal lipase-per-gram-fat ratio</li>
                         <li style="margin-bottom: 6px;">100% offline — no account needed</li>
-                        <li style="margin-bottom: 0;">Pairs with GlycoTrace for full auditing</li>
+                        <li style="margin-bottom: 0;">Pairs with GlycoTrace</li>
                     </ul>
                     <a href="https://play.google.com/store/apps/details?id=com.glucosefreaks.glucolog" target="_blank" rel="noopener" class="btn-glass" style="display: inline-block; padding: 12px 24px;">Download on Google Play</a>
                 </div>
@@ -147,7 +147,6 @@
                     <a href="/calculators">Calculators</a>
                     <a href="/freelance">Hire Me</a>
                     <a href="/web-app">Web App</a>
-                    <a href="/community_guidelines">Community Guidelines</a>
                     <a href="/privacy_policy">Privacy Policy</a>
                     <a href="/safety">User Safety</a>
                     <a href="/delete_account">Delete Account</a>
@@ -187,7 +186,7 @@
                 btn.disabled = false;
             } else {
                 msg.style.color = '#4ade80';
-                msg.textContent = "You're on the list! We'll email you when GlycoTrace v2 hits Google Play. 🎉";
+                msg.textContent = "You're on the list! We'll email you when GlycoTrace lands on the App Store. 🎉";
                 e.target.style.display = 'none';
                 gtag('event', 'waitlist_signup', { email });
             }
