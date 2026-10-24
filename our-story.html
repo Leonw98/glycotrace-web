@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Our Story | GlycoTrace — Built by a Type 3c Patient</title>
+    <title>Our Story | GlycoTrace, Built by a Type 3c Patient</title>
     <link rel="icon" type="image/png" href="logo.png">
     <meta name="description" content="GlycoTrace was built by Leon Wilkinson after being diagnosed with Type 3c diabetes following pancreatitis. Here's why it exists.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://glycotrace.co.uk/our-story">
-    <meta property="og:title" content="Our Story — GlycoTrace">
+    <meta property="og:title" content="Our Story | GlycoTrace">
     <meta property="og:description" content="Built by a Type 3c patient who couldn't find an app that did everything he needed. So he made one.">
     <meta property="og:image" content="https://glycotrace.co.uk/Assets/app/og-dashboard.png">
     <link rel="canonical" href="https://glycotrace.co.uk/our-story">
@@ -68,6 +68,26 @@
         .transcript-section p:last-child {
             margin-bottom: 0;
         }
+        .story-shots {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin: 8px 0 1.6em;
+        }
+        .story-shots figure { margin: 0; }
+        .story-shots img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 12px;
+            border: 1px solid var(--glass-border);
+        }
+        .story-shots figcaption {
+            font-size: 0.85rem;
+            color: var(--text-dim);
+            text-align: center;
+            margin-top: 8px;
+        }
         .cta-strip {
             text-align: center;
             padding: 60px 20px;
@@ -113,6 +133,18 @@
                 <p>I did look. There are a few apps, but not one that did everything I wanted. So, to cut a long story short, I made it.</p>
                 <p>The app logs insulin and carbs together, with some AI help on the food, and you can type in your blood sugar readings. Your CGM or meter stays your source of truth for glucose. It also tracks calories, carbs, protein, exercise, and insulin. I'm really interested in the patterns before and after exercise, that's where I was having most of my trouble. I got to a place which is a really good app for me, but I don't know if it would work for everyone. Let me know what you like, what you don't, and I can look to build that in.</p>
             </div>
+
+            <div class="transcript-section">
+                <h2>Going keto: where I am now</h2>
+                <p>Recently I moved to a keto way of eating, and it has been a really positive experience. The new GlycoTrace layout was a big part of that. The Today view shows exactly where I am: carbs, protein, fat and calories against my goals, and my insulin for the day, all on one screen. When you are keeping carbs low, seeing the number before you eat, not after, makes all the difference.</p>
+                <p>Logging every dose next to every meal also let me see my basal clearly. Working with that, I've settled on 16 units of long-acting insulin a day, and my blood sugar has been as stable as it's been in over a year. My CGM report shows it: over the last 90 days I was in range 57% of the time, and over the last week that is up to 81%, with no lows in either.</p>
+                <p>I'm training at the same time, so I've been eating more protein. That hasn't been a struggle, and I haven't been hungry. A lot of that confidence comes from my own records: I can look back at what I logged and see which insulin levels work best for me on training days and rest day<div class="story-shots">
+                    <figure><img src="Assets/story/stability-7d.webp" width="720" height="1076" alt="CGM time in range report for 17 to 23 October 2026: 81% in range, 9% between 10.1 and 13.3, 10% above 13.3, 0% low" loading="lazy"><figcaption>Last 7 days</figcaption></figure>
+                    <figure><img src="Assets/story/stability-90d.webp" width="720" height="1076" alt="CGM time in range report for 26 July to 23 October 2026: 57% in range, 24% between 10.1 and 13.3, 19% above 13.3, 0% low" loading="lazy"><figcaption>Last 90 days</figcaption></figure>
+                </div>gcaption></figure>
+                </div> -->
+                <p><em>This is my own experience, not advice. A low-carb diet changes how much insulin you need and can cause hypos, so please talk to your diabetes team before changing what you eat or your doses.</em></p>
+            </div>
         </div>
 
         <div class="cta-strip">
@@ -135,8 +167,8 @@
                     <a href="/">Home</a>
                     <a href="/our-story">Our Story</a>
                     <a href="#glucoenzyme">GlucoEnzyme (Creon Calculator)</a>
-                    <a href="https://play.google.com/store/apps/details?id=com.glucosefreaks.glycotrace" target="_blank" rel="noopener">GlycoTrace — Google Play</a>
-                    <a href="https://play.google.com/store/apps/details?id=com.glucosefreaks.glucolog" target="_blank" rel="noopener">GlucoEnzyme — Google Play</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.glucosefreaks.glycotrace" target="_blank" rel="noopener">GlycoTrace on Google Play</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.glucosefreaks.glucolog" target="_blank" rel="noopener">GlucoEnzyme on Google Play</a>
                     <a href="/specialized-vs-general">Specialised Tracking</a>
                     <a href="/science">The Science</a>
                     <a href="/news">News</a>
