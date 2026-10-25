@@ -13,7 +13,7 @@
     <meta property="og:description" content="Free insulin and carb log for Type 1, Type 2 and Type 3c diabetes, GLP-1 users (Ozempic/Mounjaro) and finger-prick users. AI food logging, enzyme doses with meals, plus a dedicated Creon/PERT calculator companion.">
     <meta property="og:image" content="https://glycotrace.co.uk/Assets/app/og-dashboard.png">
     <link rel="canonical" href="https://glycotrace.co.uk/">
-    <link rel="stylesheet" href="style.css?v=1.7">
+    <link rel="stylesheet" href="style.css?v=1.8">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
@@ -229,6 +229,27 @@
         </div>
     </section>
 
+    <section id="video" class="video-premium">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">One minute</div>
+                <h2 class="title-fancy">See it in action.</h2>
+            </div>
+            <div class="video-wrap">
+                <div class="video-frame glass-card" data-yt="FqERd1Pv2jA">
+                    <button type="button" class="video-play" aria-label="Play the GlycoTrace video">
+                        <img src="Assets/promo-poster.webp" alt="GlycoTrace: food, insulin and blood sugar, logged in seconds" width="540" height="960" loading="lazy">
+                        <span class="video-play-icon" aria-hidden="true"><i data-lucide="play"></i></span>
+                    </button>
+                </div>
+                <div class="video-copy">
+                    <p>A quick look at a day in GlycoTrace: describe or photograph a meal and get an estimate of the carbs, log your insulin next to it, and add your blood sugar reading. Your totals and your 7, 30 and 90 day averages sit on one screen.</p>
+                    <p class="video-note">Plays from YouTube when you press play. <a href="https://www.youtube.com/watch?v=FqERd1Pv2jA" target="_blank" rel="noopener">Watch on YouTube</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section id="screenshots" class="screenshots-premium">
         <div class="container">
             <div class="section-header">
@@ -258,11 +279,11 @@
                 </div>
                 <div class="screenshot-item glass-card portrait">
                     <img src="Assets/Screenshot_20260411-161433.png?v=3" alt="GlucoEnzyme PERT Calculator" loading="lazy">
-                    <h4>GlucoEnzyme — PERT Calculator</h4>
+                    <h4>GlucoEnzyme: PERT Calculator</h4>
                 </div>
                 <div class="screenshot-item glass-card portrait">
                     <img src="Assets/Screenshot_20260411-182832.png?v=3" alt="GlucoEnzyme Dose History" loading="lazy">
-                    <h4>GlucoEnzyme — Dose History</h4>
+                    <h4>GlucoEnzyme: Dose History</h4>
                 </div>
             </div>
         </div>
@@ -303,7 +324,7 @@
 
             <div style="text-align: center; margin-top: 50px;">
                 <a href="https://play.google.com/store/apps/details?id=com.glucosefreaks.glucolog" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;padding:12px 28px;border:1px solid rgba(74,222,128,0.4);border-radius:12px;background:rgba(74,222,128,0.07);font-size:0.95rem;color:#4ade80;font-weight:600;text-decoration:none;">
-                    GlucoEnzyme — Available on Google Play
+                    GlucoEnzyme on Google Play
                 </a>
                 <p style="margin-top: 16px; font-size: 0.85rem; color: var(--text-dim);">
                     For EPI / pancreatic insufficiency / post-pancreatectomy users. Free. Not a medical device - always follow your clinician's guidance.
@@ -329,10 +350,10 @@
 
                 <div class="badge-row">
                     <span style="display:inline-flex;align-items:center;gap:8px;padding:12px 28px;border:1px solid rgba(74,222,128,0.4);border-radius:12px;background:rgba(74,222,128,0.07);font-size:0.95rem;color:#4ade80;font-weight:600;">
-                        GlycoTrace — Live on Google Play
+                        GlycoTrace on Google Play
                     </span>
                     <a href="https://play.google.com/store/apps/details?id=com.glucosefreaks.glucolog" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;padding:12px 28px;border:1px solid rgba(74,222,128,0.3);border-radius:12px;background:rgba(74,222,128,0.05);font-size:0.95rem;color:#4ade80;font-weight:600;text-decoration:none;">
-                        GlucoEnzyme — Live on Google Play
+                        GlucoEnzyme on Google Play
                     </a>
                 </div>
 
@@ -358,8 +379,8 @@
                     <a href="/">Home</a>
                     <a href="/our-story">Our Story</a>
                     <a href="#glucoenzyme">GlucoEnzyme (Creon Calculator)</a>
-                    <a href="https://play.google.com/store/apps/details?id=com.glucosefreaks.glycotrace" target="_blank" rel="noopener">GlycoTrace — Google Play</a>
-                    <a href="https://play.google.com/store/apps/details?id=com.glucosefreaks.glucolog" target="_blank" rel="noopener">GlucoEnzyme — Google Play</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.glucosefreaks.glycotrace" target="_blank" rel="noopener">GlycoTrace on Google Play</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.glucosefreaks.glucolog" target="_blank" rel="noopener">GlucoEnzyme on Google Play</a>
                     <a href="/specialized-vs-general">Specialised Tracking</a>
                     <a href="/science">The Science</a>
                     <a href="/blog">Type 3c Guides</a>
@@ -391,6 +412,18 @@
         ScrollReveal().reveal('h1', { delay: 100, distance: '30px', origin: 'top' });
 
         document.addEventListener('DOMContentLoaded', () => {
+            // Load the YouTube player only when asked, so no YouTube requests or
+            // cookies happen for visitors who do not press play.
+            document.querySelectorAll('.video-frame[data-yt]').forEach(function (frame) {
+                frame.querySelector('.video-play').addEventListener('click', function () {
+                    var iframe = document.createElement('iframe');
+                    iframe.src = 'https://www.youtube-nocookie.com/embed/' + frame.dataset.yt + '?autoplay=1&rel=0&playsinline=1';
+                    iframe.title = 'GlycoTrace video';
+                    iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+                    iframe.allowFullscreen = true;
+                    frame.replaceChildren(iframe);
+                });
+            });
             lucide.createIcons();
         });
     </script>
