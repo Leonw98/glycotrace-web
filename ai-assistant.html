@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log Food by Talking to Your AI Assistant | GlycoTrace</title>
+    <meta name="description" content="Connect GlycoTrace to Claude and log meals, exercise, insulin and blood sugar by saying what happened. Setup steps, example prompts, what the assistant can and cannot do, and how to disconnect.">
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="canonical" href="https://glycotrace.co.uk/ai-assistant">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Log your diabetes data by talking to your AI assistant">
+    <meta property="og:description" content="Tell your assistant what you ate. It works out the carbs and writes the entry to your GlycoTrace log.">
+    <meta property="og:url" content="https://glycotrace.co.uk/ai-assistant">
+    <meta property="og:image" content="https://glycotrace.co.uk/logo.png">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://glycotrace.co.uk/ai-assistant",
+      "url": "https://glycotrace.co.uk/ai-assistant",
+      "name": "Log your diabetes data by talking to your AI assistant",
+      "description": "Connect GlycoTrace to Claude and log meals, exercise, insulin and blood sugar by saying what happened.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "LW Data Labs Ltd",
+        "logo": { "@type": "ImageObject", "url": "https://glycotrace.co.uk/logo.png" }
+      }
+    }
+    </script>
+
+    <link rel="stylesheet" href="style.css?v=1.7">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="glow-bg"></div>
+
+    <nav>
+        <div class="container nav-container">
+            <a href="/" class="logo-wrapper" style="text-decoration: none;">
+                <img src="logo.png" alt="GlycoTrace Logo" class="nav-logo">
+                <span class="logo-text">GlycoTrace</span>
+            </a>
+            <button class="nav-toggle" onclick="this.classList.toggle('active');document.querySelector('.nav-links').classList.toggle('open')" aria-label="Menu"><span></span><span></span><span></span></button>
+            <div class="nav-links">
+                <a href="/#story">The Mission</a>
+                <a href="/science">The Science</a>
+                <a href="/news">News</a>
+                <a href="/resources">Resources</a>
+                <a href="/web-app">Web App</a>
+                <a href="/apply" class="btn-nav">Download</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="py-80 text-centre">
+        <div class="container">
+            <div class="section-tag">AI Assistant Connector</div>
+            <h1>Say what you ate. Your assistant <span class="gradient-text">logs it</span>.</h1>
+            <p style="max-width: 720px; margin: 16px auto 0; color: var(--text-dim); font-size: 1.2rem;">
+                Connect GlycoTrace to the AI assistant you already use. Tell it roughly what you had for lunch, it works out the carbohydrates and writes the entry to your log. No switching apps, no typing numbers.
+            </p>
+        </div>
+    </header>
+
+    <main class="container py-80" style="padding-top: 0;">
+
+        <section class="glass-card legal-section" style="max-width: 860px; margin: 0 auto 32px;">
+            <h2>What it does</h2>
+            <p>The connector gives your assistant access to your own GlycoTrace log, and nobody else's. Once connected it can:</p>
+            <ul style="color: var(--text-dim); padding-left: 20px;">
+                <li style="margin-bottom: 8px;"><strong>Read your log:</strong> blood sugar readings, food, insulin, enzyme doses, exercise, saved meals, and your units and goals.</li>
+                <li style="margin-bottom: 8px;"><strong>Add entries:</strong> food with its estimated carbohydrates, protein, fat and calories; exercise; and insulin doses and blood sugar readings that you tell it you took.</li>
+                <li style="margin-bottom: 0;"><strong>Correct or remove</strong> entries that an assistant added. Anything you logged yourself in the app stays yours to change.</li>
+            </ul>
+            <p style="margin-top: 16px;">Entries added this way appear in the Android app and the web app like any other, marked as logged by an assistant. Food numbers worked out by an assistant are estimates, and it will tell you so.</p>
+        </section>
+
+        <section class="glass-card legal-section" style="max-width: 860px; margin: 0 auto 32px;">
+            <h2>What it will not do</h2>
+            <p>The connector records and reports what you logged. It does not calculate or suggest insulin or enzyme doses, and it asks the assistant not to either. Dosing decisions belong with you and your diabetes team. The assistant cannot change your password or email address, delete your account, or reach your subscription.</p>
+        </section>
+
+        <section class="glass-card legal-section" style="max-width: 860px; margin: 0 auto 32px;">
+            <h2>Set it up with Claude</h2>
+            <p>You need a GlycoTrace account, which is free, and a Claude account. Claude's free plan allows one connector that you add yourself.</p>
+            <ol style="color: var(--text-dim); padding-left: 20px;">
+                <li style="margin-bottom: 8px;">Open <strong>claude.ai</strong> in a browser on a computer. Setup has to be done there once; afterwards the connector also works in the Claude phone app.</li>
+                <li style="margin-bottom: 8px;">Go to <strong>Settings</strong>, then <strong>Connectors</strong>, then <strong>Add custom connector</strong>.</li>
+                <li style="margin-bottom: 8px;">Name it GlycoTrace and paste this address: <code>https://mcp.glycotrace.co.uk/mcp</code></li>
+                <li style="margin-bottom: 8px;">Press <strong>Connect</strong>. A GlycoTrace page opens. Sign in with your usual details, read what the assistant is asking for, and press <strong>Allow</strong>.</li>
+                <li style="margin-bottom: 0;">Start a new chat and try one of the examples below.</li>
+            </ol>
+            <p style="margin-top: 16px;">If you use Claude Code, run this once in a terminal and sign in when the browser opens:</p>
+            <p><code>claude mcp add --transport http glycotrace https://mcp.glycotrace.co.uk/mcp</code></p>
+        </section>
+
+        <section class="glass-card legal-section" style="max-width: 860px; margin: 0 auto 32px;">
+            <h2>Things to say</h2>
+            <ul style="color: var(--text-dim); padding-left: 20px;">
+                <li style="margin-bottom: 8px;">"I had two slices of wholemeal toast with butter and a black coffee at about 8 this morning. Log it in GlycoTrace."</li>
+                <li style="margin-bottom: 8px;">"What did I eat yesterday, and what was my average blood sugar?"</li>
+                <li style="margin-bottom: 8px;">"I did a 30 minute brisk walk at lunchtime, log that."</li>
+                <li style="margin-bottom: 8px;">"My blood sugar was 6.4 at 2pm, log it."</li>
+                <li style="margin-bottom: 8px;">"Actually it was one slice of toast, not two. Fix that entry."</li>
+                <li style="margin-bottom: 0;">"Look at my last two weeks. Which meals were followed by my highest readings?"</li>
+            </ul>
+            <p style="margin-top: 16px;">If the assistant answers from general knowledge without looking at your log, add "use GlycoTrace" to your message.</p>
+        </section>
+
+        <section class="glass-card legal-section" style="max-width: 860px; margin: 0 auto 32px;">
+            <h2>Other assistants</h2>
+            <p>The connector uses an open standard, the Model Context Protocol, so it is not tied to one company. At the time of writing, ChatGPT only allows connectors you add yourself on its paid plans, and Gemini does not offer the option in the UK. If your assistant has a setting for a custom connector or a remote MCP server, give it the address above.</p>
+            <p>If yours has no such setting, the Android app and the web app can copy a day or a date range of your log as plain text, which you can paste into any assistant. That route is read only.</p>
+        </section>
+
+        <section class="glass-card legal-section" style="max-width: 860px; margin: 0 auto 32px;">
+            <h2>Your data</h2>
+            <p>When you connect an assistant, the parts of your log it asks for are sent to the company that runs that assistant, and are then handled under that company's own privacy terms. You choose this by pressing Allow, and you can withdraw it at any time. Section 5.1 of our <a href="/privacy_policy" style="color: var(--secondary);">privacy policy</a> sets out the detail.</p>
+            <p><strong>To disconnect:</strong> in Claude, go to Settings, then Connectors, and remove GlycoTrace. The assistant loses access straight away. Entries it already added stay in your log until you delete them.</p>
+            <p>There are limits to keep the log safe from mistakes: an assistant can add up to 300 entries to your log in a day.</p>
+        </section>
+
+        <section class="glass-card legal-section" style="max-width: 860px; margin: 0 auto 32px;">
+            <h2>If something goes wrong</h2>
+            <ul style="color: var(--text-dim); padding-left: 20px;">
+                <li style="margin-bottom: 8px;"><strong>The sign-in page does not open, or shows an error.</strong> Check the address has no spaces and ends in <code>/mcp</code>. Then remove the connector and add it again.</li>
+                <li style="margin-bottom: 8px;"><strong>The assistant says it cannot reach GlycoTrace.</strong> Check the connector is switched on for that chat. In Claude this is under the tools menu beside the message box.</li>
+                <li style="margin-bottom: 8px;"><strong>It asks you to sign in again.</strong> Sign-ins expire from time to time. Signing in again does not affect your data.</li>
+                <li style="margin-bottom: 8px;"><strong>An entry is wrong.</strong> Tell the assistant what to correct, or edit the entry in the app.</li>
+                <li style="margin-bottom: 0;"><strong>"Too many requests" or a daily limit message.</strong> Wait a minute, or until tomorrow for the daily limit.</li>
+            </ul>
+            <p style="margin-top: 16px;">For anything else, email <a href="mailto:leon@lwdatalabs.co.uk" style="color: var(--secondary);">leon@lwdatalabs.co.uk</a>.</p>
+        </section>
+
+        <section class="cta-fancy">
+            <div class="cta-glass-card">
+                <h2>No account yet?</h2>
+                <p>Create one in the browser, free, then connect your assistant.</p>
+                <a href="https://app.glycotrace.co.uk" target="_blank" rel="noopener" class="btn-primary-fancy">Open the web app</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-logo">
+                    <img src="logo.png" alt="Logo" class="footer-img">
+                    <span>GlycoTrace</span>
+                </div>
+                <div class="footer-links">
+                    <a href="/">Home</a>
+                    <a href="/science">The Science</a>
+                    <a href="/web-app">Web App</a>
+                    <a href="/ai-assistant">AI Assistant</a>
+                    <a href="/news">News</a>
+                    <a href="/resources">Resources</a>
+                    <a href="/calculators">Calculators</a>
+                    <a href="/privacy_policy">Privacy Policy</a>
+                    <a href="/safety">User Safety</a>
+                    <a href="/delete_account">Delete Account</a>
+                </div>
+                <div class="footer-info">
+                    <p>&copy; 2026 LW Data Labs Ltd.</p>
+                    <p class="legal">England &amp; Wales Co. No. 17048417</p>
+                    <div style="margin-top: 15px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 15px;">
+                        <p style="font-size: 0.75rem; opacity: 0.65; line-height: 1.5;"><strong>Medical Disclaimer:</strong> GlycoTrace is a personal data logging tool, not a medical device. It does not provide medical advice, diagnosis, or treatment. Always consult your diabetes healthcare team, including your doctor, diabetes nurse specialist, or dietitian, before changing your insulin, medication, or treatment plan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>lucide.createIcons();</script>
+</body>
+</html>
