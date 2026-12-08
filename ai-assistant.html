@@ -3,16 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Log Food by Talking to Your AI Assistant | GlycoTrace</title>
-    <meta name="description" content="Connect GlycoTrace to Claude and log meals, exercise, insulin and blood sugar by saying what happened. Setup steps, example prompts, what the assistant can and cannot do, and how to disconnect.">
+    <title>MCP Food Logging for Diabetes: Log Meals from Claude | GlycoTrace</title>
+    <meta name="description" content="A diabetes MCP server and Claude connector. Say what you ate and your assistant works out the carbs and logs it, with insulin, enzymes, exercise and blood sugar. Free, works in Claude chat, the phone app and Claude Code.">
     <link rel="icon" type="image/png" href="logo.png">
     <link rel="canonical" href="https://glycotrace.co.uk/ai-assistant">
 
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Log your diabetes data by talking to your AI assistant">
+    <meta property="og:title" content="MCP food logging for diabetes: say what you ate, your assistant logs it">
     <meta property="og:description" content="Tell your assistant what you ate. It works out the carbs and writes the entry to your GlycoTrace log.">
     <meta property="og:url" content="https://glycotrace.co.uk/ai-assistant">
-    <meta property="og:image" content="https://glycotrace.co.uk/logo.png">
+    <meta property="og:image" content="https://glycotrace.co.uk/ai-assistant-demo.jpg">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the GlycoTrace MCP server?",
+          "acceptedAnswer": { "@type": "Answer", "text": "It is a remote Model Context Protocol server at https://mcp.glycotrace.co.uk/mcp. Once connected, an AI assistant can read your GlycoTrace diabetes log and add food, exercise, insulin, enzyme doses and blood sugar readings to it when you ask." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it free?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. The connector and a GlycoTrace account are free. Claude's free plan allows one custom connector." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work in Claude Code?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Run claude mcp add --transport http glycotrace https://mcp.glycotrace.co.uk/mcp and sign in when the browser opens. You can then log a meal without leaving the terminal." }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the assistant tell me how much insulin to take?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. The connector records and reports what you logged. It does not calculate or suggest insulin or enzyme doses." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use it with Type 3c diabetes and pancreatic enzymes?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. GlycoTrace was built by someone with Type 3c diabetes. The assistant can log enzyme doses you tell it you took alongside the meal, and read them back." }
+        }
+      ]
+    }
+    </script>
 
     <script type="application/ld+json">
     {
@@ -52,6 +86,7 @@
                 <a href="/news">News</a>
                 <a href="/resources">Resources</a>
                 <a href="/web-app">Web App</a>
+                <a href="/ai-assistant">AI Assistant</a>
                 <a href="/apply" class="btn-nav">Download</a>
             </div>
         </div>
@@ -68,6 +103,13 @@
     </header>
 
     <main class="container py-80" style="padding-top: 0;">
+
+        <section style="max-width: 860px; margin: 0 auto 32px; text-align: center;">
+            <video src="ai-assistant-demo.mp4" poster="ai-assistant-demo.jpg" controls muted playsinline preload="none" width="320" style="max-width: 100%; border-radius: 24px; border: 1px solid var(--glass-border);">
+                Your browser cannot play this video.
+            </video>
+            <p style="color: var(--text-dim); font-size: 0.95rem; margin-top: 12px;">A real log, recorded on a phone and sped up: a cheese sandwich and an insulin dose, said out loud, approved, and in the log a few seconds later.</p>
+        </section>
 
         <section class="glass-card legal-section" style="max-width: 860px; margin: 0 auto 32px;">
             <h2>What it does</h2>
@@ -97,6 +139,19 @@
             </ol>
             <p style="margin-top: 16px;">If you use Claude Code, run this once in a terminal and sign in when the browser opens:</p>
             <p><code>claude mcp add --transport http glycotrace https://mcp.glycotrace.co.uk/mcp</code></p>
+        </section>
+
+        <section class="glass-card legal-section" style="max-width: 860px; margin: 0 auto 32px;">
+            <h2>Log your lunch without leaving the terminal</h2>
+            <p>If you write code for a living and have diabetes, you know the pattern: you eat at the desk, mean to log it, and three hours later cannot remember what was in the sandwich. With the connector in Claude Code, logging is one line in the session you already have open: "had a chicken wrap and a flat white, log it". The entry is in your log before you are back in the diff.</p>
+            <p>Technical details, for the curious:</p>
+            <ul style="color: var(--text-dim); padding-left: 20px;">
+                <li style="margin-bottom: 8px;"><strong>Endpoint:</strong> <code>https://mcp.glycotrace.co.uk/mcp</code>, Streamable HTTP transport.</li>
+                <li style="margin-bottom: 8px;"><strong>Sign-in:</strong> OAuth 2.1 with PKCE and dynamic client registration, so clients connect with the address alone. You approve each assistant on a GlycoTrace consent page.</li>
+                <li style="margin-bottom: 8px;"><strong>Reading tools:</strong> daily summary, glucose readings, food, insulin, exercise, saved meals, profile, and a search of foods you logged before so numbers get reused.</li>
+                <li style="margin-bottom: 8px;"><strong>Writing tools:</strong> log food, insulin, exercise and glucose; correct a food entry; remove an entry. Each is marked as changing data, so your client asks before it writes.</li>
+                <li style="margin-bottom: 0;"><strong>Limits:</strong> an assistant's token can reach your logs and profile but cannot change your account, password or subscription, and can only change entries an assistant added. Database row level security enforces this, not just the server.</li>
+            </ul>
         </section>
 
         <section class="glass-card legal-section" style="max-width: 860px; margin: 0 auto 32px;">
@@ -135,6 +190,15 @@
                 <li style="margin-bottom: 0;"><strong>"Too many requests" or a daily limit message.</strong> Wait a minute, or until tomorrow for the daily limit.</li>
             </ul>
             <p style="margin-top: 16px;">For anything else, email <a href="mailto:leon@lwdatalabs.co.uk" style="color: var(--secondary);">leon@lwdatalabs.co.uk</a>.</p>
+        </section>
+
+        <section class="glass-card legal-section" style="max-width: 860px; margin: 0 auto 32px;">
+            <h2>Questions</h2>
+            <p><strong>What is the GlycoTrace MCP server?</strong><br>A remote Model Context Protocol server at <code>https://mcp.glycotrace.co.uk/mcp</code>. Once connected, an AI assistant can read your GlycoTrace diabetes log and add food, exercise, insulin, enzyme doses and blood sugar readings to it when you ask.</p>
+            <p><strong>Is it free?</strong><br>Yes. The connector and a GlycoTrace account are free. Claude's free plan allows one custom connector.</p>
+            <p><strong>Does it work in Claude Code?</strong><br>Yes. Run the command in the setup section and sign in when the browser opens. You can then log a meal without leaving the terminal.</p>
+            <p><strong>Will the assistant tell me how much insulin to take?</strong><br>No. The connector records and reports what you logged. It does not calculate or suggest insulin or enzyme doses.</p>
+            <p style="margin-bottom: 0;"><strong>Can I use it with Type 3c diabetes and pancreatic enzymes?</strong><br>Yes. GlycoTrace was built by someone with Type 3c diabetes. The assistant can log enzyme doses you tell it you took alongside the meal, and read them back.</p>
         </section>
 
         <section class="cta-fancy">
